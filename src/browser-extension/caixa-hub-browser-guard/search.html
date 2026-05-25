@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atlas Hub • Pesquisa</title>
+  <link rel="stylesheet" href="search.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><img id="brand-logo" src="assets/atlas-hub-logo.png" alt="Atlas Hub"><div><strong id="brand-title">Atlas Hub</strong><small id="status">Pesquisa protegida</small></div></div>
+    <form class="top-search" id="search-form">
+      <span>⌕</span><input id="q" autocomplete="off" placeholder="Pesquisar na web"><button>Pesquisar</button>
+    </form>
+    <nav><a class="active" id="nav-web" href="#">Web</a><a id="nav-images" href="#">Imagens</a><a id="nav-home" href="newtab.html">Início</a></nav>
+  </header>
+  <main class="layout">
+    <aside class="sidebar">
+      <h2>Atlas Hub</h2>
+      <p id="unit-label">Navegador protegido</p>
+      <a class="side-link active" href="newtab.html">Início protegido</a>
+      <a class="side-link" id="open-web" href="#">Abrir Atlas Hub Web</a>
+      <a class="side-link" id="external-search" href="#">Pesquisar fora</a>
+      <div class="security-box"><b>🛡️ Proteção ativa</b><span>Bloqueios, favoritos e credenciais continuam monitorados pela extensão.</span></div>
+    </aside>
+    <section class="results">
+      <div class="result-head"><div><h1>Resultados protegidos</h1><p>Busca por <b id="query-label">-</b></p></div><span id="count-label">Atlas Hub</span></div>
+      <article class="result-card highlight"><span class="pill">Ação rápida</span><h2>Abrir pesquisa completa na web</h2><p>O Atlas Hub mantém a tela personalizada e permite abrir a busca no provedor configurado quando necessário.</p><div class="actions"><a id="provider-link" class="primary" href="#">Abrir resultado externo</a><a id="images-link" class="secondary" href="#">Ver imagens</a></div></article>
+      <article class="result-card"><span class="pill">Favoritos corporativos</span><h2>Atalhos liberados pela empresa</h2><p>Os favoritos configurados no painel aparecem como atalhos seguros para a equipe.</p><div class="fav-grid" id="favorites"></div></article>
+      <article class="result-card"><span class="pill">Segurança</span><h2>Ambiente monitorado</h2><p>Sites bloqueados, tentativas de acesso e preenchimento seguro continuam registrados nos logs do navegador protegido.</p></article>
+    </section>
+  </main>
+  <script src="search.js"></script>
+</body>
+</html>

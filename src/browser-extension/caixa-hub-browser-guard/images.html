@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atlas Hub • Imagens</title>
+  <link rel="stylesheet" href="search.css">
+</head>
+<body class="images-body">
+  <header class="topbar">
+    <div class="brand"><img id="brand-logo" src="assets/atlas-hub-logo.png" alt="Atlas Hub"><div><strong id="brand-title">Atlas Hub</strong><small id="status">Imagens protegidas</small></div></div>
+    <form class="top-search" id="search-form">
+      <span>⌕</span><input id="q" autocomplete="off" placeholder="Pesquisar imagens"><button>Pesquisar</button>
+    </form>
+    <nav><a id="nav-web" href="#">Web</a><a class="active" id="nav-images" href="#">Imagens</a><a id="nav-home" href="newtab.html">Início</a></nav>
+  </header>
+  <main class="image-layout">
+    <div class="result-head"><div><h1>Galeria protegida</h1><p>Imagens para <b id="query-label">-</b></p></div><a id="provider-link" class="primary" href="#">Abrir busca externa</a></div>
+    <section class="masonry" id="masonry"></section>
+  </main>
+  <script src="images.js"></script>
+</body>
+</html>

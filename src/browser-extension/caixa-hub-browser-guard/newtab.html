@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atlas Hub</title>
+  <link rel="stylesheet" href="newtab.css">
+</head>
+<body>
+  <main class="atlas-shell" id="atlas-shell">
+    <div class="atlas-backdrop" id="atlas-backdrop"></div>
+    <div class="atlas-logo-watermark"><img id="watermark-logo" alt="Atlas Hub" src="assets/atlas-hub-logo.png"></div>
+
+    <header class="atlas-topbar">
+      <div class="atlas-brand">
+        <span class="brand-orb"><img id="brand-logo" alt="Atlas Hub" src="assets/atlas-hub-logo.png"></span>
+        <div>
+          <strong id="brand-title">Atlas Hub</strong>
+          <small id="bridge-status">Conectando ao sistema local...</small>
+        </div>
+      </div>
+      <div class="atlas-top-actions">
+        <span class="unit-pill" id="unit-pill">Unidade não configurada</span>
+        <button class="ghost-btn" id="open-web" type="button">Abrir Atlas Hub</button>
+        <span class="clock" id="clock">--:--</span>
+      </div>
+    </header>
+
+    <section class="hero-card">
+      <div class="hero-badge"><span>🛡️</span><b>Navegador protegido</b></div>
+      <h1 id="headline">Atlas Hub</h1>
+      <p id="subtitle">Protegendo o navegador contra sites não autorizados e acessos maliciosos.</p>
+
+      <div class="search-panel">
+        <div class="search-mode">
+          <button class="mode-btn active" data-mode="web" type="button">Web</button>
+          <button class="mode-btn" data-mode="images" type="button">Imagens</button>
+        </div>
+        <div class="search-box">
+          <span class="search-icon">⌕</span>
+          <input id="search" autocomplete="off" placeholder="Pesquisar ou abrir endereço">
+          <button id="go" type="button">Pesquisar</button>
+        </div>
+      </div>
+
+      <div class="favorites-title"><span>Favoritos corporativos</span><small id="favorites-count">0 atalhos</small></div>
+      <div class="favorites" id="favorites"></div>
+    </section>
+
+    <footer class="atlas-footer">
+      <span id="machine-status">Aguardando diagnóstico da extensão...</span>
+      <span>Atlas Hub • Ambiente corporativo monitorado</span>
+    </footer>
+  </main>
+  <script src="newtab.js"></script>
+</body>
+</html>

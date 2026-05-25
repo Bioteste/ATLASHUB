@@ -1,0 +1,45 @@
+{
+  "manifest_version": 3,
+  "name": "Atlas Hub Guardião do Navegador",
+  "description": "Nova aba corporativa, favoritos, bloqueio de sites, logs e preenchimento seguro conectado ao Atlas Hub.",
+  "version": "1.1.0",
+  "minimum_chrome_version": "110",
+  "permissions": [
+    "storage",
+    "tabs",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>",
+    "http://127.0.0.1/*",
+    "http://localhost/*"
+  ],
+  "background": {
+    "service_worker": "service-worker.js"
+  },
+  "action": {
+    "default_title": "Atlas Hub Guardião",
+    "default_popup": "popup.html"
+  },
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["assets/*", "blocked.css"],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
