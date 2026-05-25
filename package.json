@@ -1,0 +1,51 @@
+{
+  "name": "caixa-hub-dual",
+  "version": "1.0.0-beta",
+  "description": "Caixa Hub Dual App - Servidor ou Terminal via WebRTC",
+  "main": "main.js",
+  "author": "Atlas Tecnologia / João Vitor",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron .",
+    "check": "node scripts/check.js",
+    "pack:linux": "electron-builder --linux AppImage deb --x64",
+    "pack:win": "electron-builder --win nsis --x64"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "pg": "^8.12.0",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "br.com.atlas.caixahub",
+    "productName": "Caixa Hub",
+    "asar": true,
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "src/**/*",
+      "package.json"
+    ],
+    "linux": {
+      "target": ["AppImage", "deb"],
+      "category": "Office"
+    },
+    "win": {
+      "target": ["nsis"]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    }
+  }
+}
